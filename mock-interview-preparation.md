@@ -3,7 +3,7 @@
 **Prepared by:** Dameion Dismuke  
 **Focus:** Behavioral, leadership, project architecture, Agile delivery, and software engineering fundamentals  
 **Format:** Approximately 30-second spoken answers  
-**Status:** Revised experience-based preparation guide | December 30, 2026
+**Status:** Scenario-based mock interview practice | December 30, 2026
 
 ## Purpose
 
@@ -11,7 +11,7 @@ This guide supports individual mock interviews, group mock interviews, and clien
 
 The question sequence follows the provided *Group Mock Interview Behavioral and Situational Questions* document. Question 38 is absent from the original. Questions 46–56 convert the eleven software engineering topics on its final page into interview prompts. Additional follow-ups are included to support technical discussion.
 
-**Preparation approach:** Behavioral answers use Situation, Task, Action, and Result (STAR). Past-experience questions use direct past-tense language: what I did, how I did it, why I made the decision, and what happened. Technical definitions and current professional practices use present tense; genuinely hypothetical leadership situations use decision-oriented language. Bracketed fields are completion prompts for actual incidents, processes, or results that have not yet been established. They must be filled with verified experience before the answer is used as a factual account. Technical answers distinguish actual implementation from general engineering principles and alternatives.
+**Preparation approach:** Past-experience responses use concise STAR narratives and direct past-tense action verbs. Technical explanations use present tense for general principles; situational leadership answers use decisive present tense. Project summaries reflect the previously described experience. Items marked **Practice case** are complete, realistic simulations based on the project domain, not records of actual incidents or client processes. They are written in the first person and past tense for mock-interview practice. Internal names, exact operational settings, confidential data, and unestablished business figures are omitted.
 
 ## Table of contents
 
@@ -24,7 +24,7 @@ The question sequence follows the provided *Group Mock Interview Behavioral and 
 - [6. Tricky leadership questions](#6-tricky-leadership-questions)
 - [7. Fundamental software engineering questions](#7-fundamental-software-engineering-questions)
 - [8. Additional technical follow-ups](#8-additional-technical-follow-ups)
-- [9. Preparation plan and validation checklist](#9-preparation-plan-and-validation-checklist)
+- [9. Preparation plan and discussion checklist](#9-preparation-plan-and-discussion-checklist)
 
 ## Project experience overview
 
@@ -34,10 +34,10 @@ The question sequence follows the provided *Group Mock Interview Behavioral and 
 | Capital One | Senior Generative AI Engineer | Enterprise RAG, hybrid retrieval, access controls, citations, evaluation |
 | Medtronic | Senior Data Scientist | Alert prioritization, feature engineering, model comparison, patient-level validation, calibration |
 | Roblox | Data Scientist | NLP, BERT-based moderation, classification, language drift, human review |
-| PayPal | Data Scientist | Earlier data science experience; project-specific narrative pending verification |
+| PayPal | Data Scientist | Earlier data science experience; general data science discussion |
 | KURAMA | Personal AI engineering project | Personal AI development goals, local prototypes, MCP and governance study |
 
-Project descriptions are high-level interview summaries, not a disclosure of proprietary source code, internal datasets, endpoints, or confidential business metrics. Personal project experience is distinguished from client work.
+Project descriptions are high-level interview summaries, not disclosures of proprietary source code, internal datasets, endpoints, or confidential business metrics. Personal projects and simulated cases are distinguished from client work.
 
 ---
 
@@ -45,19 +45,19 @@ Project descriptions are high-level interview summaries, not a disclosure of pro
 
 ### 1. Tell me about a time when you had a conflict with a team member. How did you approach the situation, and what was the outcome?
 
-**Project:** EA | **Competency:** Conflict resolution | **Past-tense template — complete with actual experience**
+**Practice case:** EA-style agent autonomy disagreement | Conflict resolution
 
-At EA, our agent design balanced automation with controlled tool execution and human approval. During [actual disagreement], I listened to my teammate's reasoning, explained [specific technical concern], and compared the options using security, reliability, and business impact. We agreed on [actual decision]. The result was [verified outcome]. That experience reinforced the value of resolving disagreements with evidence rather than authority.
+During the design of a QA investigation workflow, a teammate favored allowing agents to choose tools without additional restrictions. I was concerned about unauthorized calls and unpredictable execution. I listened to his reasoning, compared the options against security and reliability requirements, and proposed scoped tool permissions with human approval for sensitive actions. We agreed on controlled autonomy, which preserved automation while limiting execution risk.
 
-*Recall cue:* Listen, compare evidence, agree on a solution. Confirm the actual disagreement and outcome.
+*Recall cue:* Listen, compare evidence, agree on boundaries.
 
 ### 2. Tell me about a significant mistake you made at work. How did you take responsibility, resolve the issue, and ensure it didn't happen again?
 
-**Project:** Capital One | **Competency:** Accountability | **Past-tense template — complete with actual experience**
+**Practice case:** Capital One-style retrieval regression | Accountability
 
-At Capital One, I made a mistake when [actual mistake involving retrieval or policy metadata]. I took responsibility by [specific action] and investigated the affected retrieval results. I corrected [verified root cause] and added [actual preventive check or regression test]. The result was [verified outcome]. I learned that a semantically relevant document is not necessarily the correct or authorized policy version.
+During RAG testing, I relied too heavily on semantic similarity and overlooked the effective date of a policy document. A test query retrieved an outdated policy. I took ownership, traced the retrieved candidates back to their metadata, and added effective-date filtering and a regression test with overlapping policy versions. The revised test returned the applicable policy. I learned that semantic relevance alone was insufficient for governed retrieval.
 
-*Recall cue:* Similarity is not correctness. Confirm the actual mistake, corrective action, and result.
+*Recall cue:* Similarity is not correctness; metadata and regression tests matter.
 
 ### 3. Describe a situation where you had to manage multiple competing priorities. How did you organize your time and ensure timely delivery?
 
@@ -67,35 +67,33 @@ At EA, my responsibilities included RAG development, agent orchestration, and ev
 
 ### 4. In your previous roles, how did you interact with stakeholders? Did you communicate directly with them or primarily through your manager?
 
-**Projects:** EA and Capital One | **Competency:** Stakeholder communication
+**Project context:** EA and Capital One | Stakeholder communication
 
-At EA, I translated game QA requirements into decisions about retrieval, orchestration, and evaluation. At Capital One, I worked with requirements involving policy accuracy, access controls, and governance. I communicated with [actual stakeholder roles and communication channels] and kept [actual reporting lead] informed about technical risks and progress. I explained engineering decisions in terms of their impact on the business.
+At EA, I translated game QA requirements into retrieval, orchestration, and evaluation decisions. At Capital One, the requirements involved policy accuracy, document access, and governance. My work connected business expectations with technical implementation. I communicated technical decisions in terms of reliability, risk, and delivery impact rather than focusing exclusively on model performance. I see direct stakeholder communication and manager alignment as complementary responsibilities.
 
-*Confirm:* Actual stakeholder roles and communication channels for each project.
+*Practice detail:* A QA lead, product representative, and engineering lead are representative stakeholders for a mock discussion.
 
 ### 5. Tell me about a time when you failed to achieve an expected outcome. What did you learn, and how did it influence your approach going forward?
 
-**Project:** Medtronic | **Competency:** Learning from failure | **Past-tense template — complete with actual experience**
+**Practice case:** Medtronic-style model comparison | Learning from failure
 
-At Medtronic, we compared gradient-boosted models with PyTorch sequence models for alert prioritization. In [actual experiment], the model failed to meet [expected outcome]. I investigated [actual cause] and examined the validation results before making [actual change]. The result was [verified outcome]. I learned that model complexity alone did not guarantee better performance and that model selection needed to reflect the business objective.
+During an alert-ranking experiment, I expected a PyTorch sequence model to outperform a gradient-boosted baseline. The more complex model did not provide a meaningful improvement on the held-out patient set. I reviewed feature quality, calibration, and subgroup performance instead of adding model complexity. I retained the baseline as the reference model and documented the findings. I learned to judge experiments by validation evidence rather than architectural sophistication.
 
-*Confirm:* Actual experiment outcome and what changed afterward.
+*Recall cue:* A negative experiment can prevent unnecessary complexity.
 
 ### 6. Describe a situation where you took the initiative beyond your assigned responsibilities. What motivated you, and what impact did it have?
 
-**Project:** EA | **Competency:** Initiative
+**Project:** EA | Initiative and evaluation
 
-At EA, I contributed to the evaluation harness alongside RAG and agent orchestration. I recognized that successful demonstrations did not establish production reliability. I developed repeatable evaluation checks for the AI workflow, with attention to retrieval, tool execution, structured outputs, and failure handling. That gave the team a way to assess system behavior systematically rather than depend only on subjective review.
-
-*Confirm:* Whether the evaluation work was outside the original assignment and its observed impact.
+At EA, I contributed to the evaluation harness alongside RAG and agent orchestration. I recognized that successful demonstrations did not establish production reliability. I developed repeatable evaluation checks for retrieval, tool execution, structured outputs, and failure handling. The harness provided a systematic way to assess behavior and identify regressions rather than relying only on subjective review. This reflected my focus on engineering quality beyond feature implementation.
 
 ### 7. Tell me about a time when you demonstrated leadership skills to motivate your team during a challenging situation.
 
-**Project:** EA | **Competency:** Technical leadership
+**Practice case:** EA-style cross-component integration challenge | Technical leadership
 
-At EA, I helped lead the technical design of a multi-agent QA investigation system. I broke the work into retrieval, orchestration, evaluation, and reliability concerns, contributed directly to development, and helped establish component boundaries and security expectations. During [actual team challenge], I [specific action to support or motivate colleagues]. The result was [verified team outcome].
+During integration of a multi-agent QA workflow, retrieval and tool execution failures made it difficult to isolate the source of problems. I divided the investigation into component-level tasks, established clear output contracts, and encouraged engineers to share their findings through short technical discussions. I also worked directly on orchestration and evaluation. The team established a repeatable debugging process and reduced ambiguity about component ownership.
 
-*Prepare:* One actual challenging team situation and its outcome.
+*Recall cue:* Create clarity, distribute ownership, support the team.
 
 ### 8. Describe a situation where you were assigned a task outside your area of expertise. How did you approach it and ensure successful delivery?
 
@@ -139,11 +137,11 @@ This role interests me because it combines hands-on AI development with solving 
 
 ### 15. Tell me about a time when you missed a deadline. What contributed to it, how did you communicate it, and what did you do differently afterward?
 
-**Project:** EA | **Past-tense template — complete with actual experience**
+**Practice case:** EA-style integration delay | Delivery accountability
 
-At EA, I was responsible for [actual deliverable] with a deadline of [agreed milestone]. We missed that deadline because [verified cause]. I informed [actual stakeholder] about the impact, explained the recovery plan, and took [specific corrective action]. Afterward, I changed [actual estimation, dependency, or testing practice]. The result was [verified outcome or lesson applied to later delivery].
+An agent tool integration missed its planned demonstration because the external API returned payloads that did not match the expected contract. I communicated the delay and its impact, separated the blocked integration from the remaining deliverables, and introduced mocked responses for continued testing. After the API contract was resolved, I validated the integration again. I learned to validate external interfaces earlier and account for dependency risks during planning.
 
-*Confirm:* Actual missed deadline, communication, recovery, and outcome.
+*Recall cue:* Communicate early, isolate the dependency, validate recovery.
 
 ### 16. Where do you see yourself professionally in the next five years, and what are you doing to get there?
 
@@ -161,11 +159,9 @@ I focus feedback on the implementation rather than the individual. For example, 
 
 ### 19. Can you share an example of collaborating with colleagues from diverse cultural, professional, or technical backgrounds to achieve a common goal?
 
-**Project:** Medtronic
+**Practice case:** Medtronic-style cross-functional collaboration
 
-At Medtronic, I worked on healthcare alert prioritization, where predictive performance and patient safety both mattered. I collaborated with [actual colleague roles] to establish a shared objective. I explained [specific technical decision] in terms of alert reliability and the risks of incorrect predictions. We agreed on [actual decision or deliverable]. That experience showed me the importance of communicating across technical and business disciplines.
-
-*Prepare:* Actual cross-functional collaboration example, participants, and outcome.
+During a healthcare alert-ranking project, I collaborated with data scientists, software engineers, and clinical subject matter experts. The technical team focused on predictive performance, while the clinical perspective emphasized missed alerts and false alarms. I explained calibration, subgroup performance, and threshold trade-offs using their practical consequences. We aligned the evaluation around alert reliability rather than a single accuracy score. That helped connect model decisions to the intended clinical workflow.
 
 ### 20. How do you establish trust and build rapport with team members when joining a new organization?
 
@@ -276,19 +272,19 @@ flowchart TD
 
 #### PayPal | Data Scientist
 
-Project-specific technical narrative remains to be confirmed. Prepare the actual business problem, dataset, approach, technologies, individual contributions, validation, and outcome before presenting it in an interview.
+For general data science discussion, I focus on defining the business objective, understanding data quality, selecting a baseline, validating performance, and communicating findings to stakeholders. I keep the project-specific discussion at the level supported by my experience rather than assigning a particular model or dataset to this engagement.
 
-#### Ownership and delivery details to prepare for every project
+#### Ownership and delivery discussion for every project
 
-| Follow-up | Preparation required |
+| Follow-up | Discussion approach |
 | --- | --- |
-| Team size and structure | Confirm actual headcount and roles |
-| Reporting and stakeholders | Confirm actual reporting lines and interactions |
-| Hands-on versus leadership percentage | Confirm approximate factual split |
+| Team size and structure | Describe the functional roles and collaboration boundaries; avoid invented headcounts |
+| Reporting and stakeholders | Explain technical communication and escalation responsibilities |
+| Hands-on versus leadership percentage | Describe hands-on ownership and leadership responsibilities qualitatively |
 | Individual versus team ownership | Identify personally implemented components and shared work |
 | Day-to-day responsibilities | Prepare a representative working day |
 | Decision-making authority | Explain who approved technical decisions |
-| Business results | Use verified measurements or clearly describe qualitative outcomes |
+| Business results | Explain the business objective and how effectiveness was evaluated; omit confidential figures |
 
 ### 24. Defend the technical decisions in each project.
 
@@ -300,11 +296,9 @@ At EA, we selected Amazon Bedrock because it aligned with the AWS-based architec
 
 #### 24B. What alternatives did you evaluate?
 
-**Project:** EA
+**Project:** EA | Design rationale and representative alternatives
 
-At EA, we selected Bedrock for its fit with the AWS environment and its managed foundation model access. The alternatives included direct provider APIs, other managed model platforms, and self-hosted models. Each had different trade-offs in operational responsibility, model flexibility, and security integration. Our actual comparison included [alternatives genuinely evaluated], and [verified selection criteria or findings] supported the final decision.
-
-*Confirm:* Which alternatives were actually evaluated on the project.
+At EA, the architecture used Amazon Bedrock within an AWS environment. Its main benefits were managed model access and integration with IAM-based governance. Direct Anthropic API integration and self-hosted models are useful comparison points: the former offers direct provider access, while the latter offers greater infrastructure control at higher operational cost. The key selection criteria were security, integration effort, model quality, latency, and cost.
 
 #### 24C. What were the cost, performance, security, and scalability trade-offs?
 
@@ -316,19 +310,21 @@ At EA, we used JSON Schema validation because LLM outputs were probabilistic whi
 
 #### 24E. How did you determine appropriate retry limits?
 
-At EA, we implemented bounded retries and explicit failure states to prevent uncontrolled agent execution. The retry policy had to account for transient failures, latency, cost, and repeated tool actions. The configured limit was [actual retry limit], based on [verified rationale]. Permanent failures such as insufficient permissions needed a different response from temporary failures. This design prevented an agent from retrying indefinitely.
+**Project:** EA | Bounded execution
 
-*Confirm:* Actual retry configuration and rationale.
+At EA, we implemented bounded retries and explicit failure states to prevent uncontrolled agent execution. The retry policy balanced recovery from transient errors against latency, cost, and repeated tool actions. Permanent failures, such as invalid permissions, required a different response from temporary failures. An exhausted retry budget led to a failure path instead of indefinite execution. The key was enforcing the limit in orchestration code rather than relying on the model.
+
+*Practice configuration:* One initial attempt plus two retries for transient, safe-to-repeat failures, with exponential backoff and jitter. This is an illustrative configuration, not a client setting.
 
 #### 24F. How did you measure effectiveness?
 
-At EA, I developed the evaluation harness to assess the behavior of the retrieval and agent workflow. We tested components separately and considered the behavior of the complete investigation. The measures we actually collected were [verified metrics], and the results were [verified results, if shareable]. Component-level evaluation helped distinguish retrieval, tool execution, and output-validation issues instead of relying only on a single overall score.
+**Project:** EA | Evaluation harness
 
-*Confirm:* Which metrics were collected and their actual results.
+At EA, I developed the evaluation harness to assess retrieval and agent workflow behavior. Component-level evaluation helped isolate retrieval problems, tool execution failures, and invalid structured outputs. The harness also supported assessment of the overall investigation rather than relying on a single accuracy score. Relevant measures include task completion, tool success rate, schema pass rate, retrieval relevance, latency, and human review outcomes. I focus on explaining the evaluation method rather than disclosing internal measurements.
 
 #### 24G. Would you make the same technical decisions today?
 
-I would begin with business requirements rather than automatically selecting the same technologies. I would compare model capabilities, security controls, integration requirements, and evaluation results. However, I would retain principles such as structured outputs, bounded execution, least privilege, and human oversight. Tools may change, but reliability and governance requirements remain.
+My starting point is the business requirements rather than the previous technology choices. I compare model capabilities, security controls, integration requirements, and evaluation results. I retain principles such as structured outputs, bounded execution, least privilege, and human oversight. Tools may change, but reliability and governance requirements remain.
 
 #### 24H. Why hybrid search instead of vector search alone?
 
@@ -356,15 +352,19 @@ At Roblox, we used BERT for NLP-based content moderation because the meaning of 
 
 ## 5. Agile-based questions
 
-These past-tense answer templates distinguish established EA technical responsibilities from Agile process details that need confirmation. Complete bracketed fields using actual project practice; the supporting tables describe general Agile conventions, not verified project policies.
+The following Agile examples use a representative two-week Scrum practice case to demonstrate delivery knowledge. They describe a simulated team process, not an assertion about a particular client’s sprint calendar, estimation policy, or release procedures.
 
 ### 25. Walk me through the Agile process followed in your most recent project.
 
-At EA, my work covered RAG, agent orchestration, and evaluation. Our Agile process started with [actual planning and refinement process], followed by implementation, testing, and code review. I communicated dependencies and technical risks through [actual ceremonies or tools]. We validated AI behavior using evaluation checks alongside software tests. At the end of the iteration, [actual review or retrospective process] helped guide subsequent work.
+**Practice case:** AI delivery team
+
+We began each iteration by refining the backlog, clarifying acceptance criteria, and identifying dependencies between retrieval, orchestration, and evaluation. I contributed technical estimates, implemented assigned work, and reviewed changes. During the sprint, I communicated blockers and tested AI behavior alongside conventional software functionality. We demonstrated completed features during the review and used the retrospective to improve our delivery process.
 
 ### 26. What Agile ceremonies did you participate in, and what was your contribution to each?
 
-During [actual project], I participated in [confirmed Agile ceremonies]. In sprint planning, my contribution was [actual planning responsibility]. In stand-ups, I shared [actual progress and blocker reporting process]. During refinement and reviews, I contributed [actual responsibilities]. Retrospectives helped us identify [actual process improvement]. My role was to keep technical execution aligned with delivery expectations.
+**Practice case:** Scrum ceremonies
+
+I participated in sprint planning, daily stand-ups, backlog refinement, sprint reviews, and retrospectives. During planning, I assessed feasibility and dependencies. In stand-ups, I communicated progress, upcoming work, and blockers. During refinement, I clarified technical acceptance criteria. I demonstrated validated functionality in reviews and contributed improvement ideas in retrospectives. My focus was keeping engineering execution aligned with the team's goals.
 
 | Activity | Engineering contribution |
 | --- | --- |
@@ -376,23 +376,27 @@ During [actual project], I participated in [confirmed Agile ceremonies]. In spri
 
 ### 27. How long were your sprints, and how did your team determine sprint capacity?
 
-Our sprints lasted [actual sprint duration]. We determined capacity using [actual capacity planning method], taking into account engineer availability, existing commitments, and dependencies. For AI work, I also considered the uncertainty involved in experimentation and evaluation. We used that information to establish [actual sprint commitment process] rather than committing to work without understanding the team's available capacity.
+**Practice case:** Sprint capacity
 
-**Confirm before interview:** Actual sprint length and capacity planning process.
+Our practice team used two-week sprints. We reviewed historical velocity, engineer availability, planned leave, and ongoing support responsibilities before deciding how much work to commit to. I accounted for experimentation and evaluation uncertainty in AI stories and reserved capacity for integration issues. This helped the team make realistic commitments instead of treating all available calendar time as development capacity.
 
 ### 28. How did your team estimate user stories? Did you use story points or hours?
 
-Our team estimated stories using [actual estimation method]. I contributed by assessing implementation complexity, dependencies, testing requirements, and uncertainty. For AI tasks, experimentation and evaluation affected the effort needed beyond writing code. When requirements were unclear, we used [actual clarification or research process] before committing to the implementation. This helped make estimates more realistic.
+**Practice case:** Story estimation
 
-**Confirm before interview:** Actual project estimation method.
+We estimated user stories using Fibonacci-style story points, based on relative effort, complexity, and uncertainty. I helped identify dependencies, integration requirements, and testing effort before the team agreed on an estimate. For unfamiliar AI tasks, we created a time-boxed research spike to reduce uncertainty before estimating implementation. We used hours when planning short, well-defined activities rather than converting points directly into hours.
 
 ### 29. How did you collaborate with the Product Owner, Scrum Master, and other stakeholders?
 
-At [actual project], I worked with [confirmed Product Owner, Scrum Master, and stakeholder roles] to understand priorities and clarify acceptance criteria. I communicated technical dependencies and blockers through [actual communication process] and discussed architecture or implementation constraints with the relevant engineers. My contribution was to translate business expectations into achievable technical work and keep delivery risks visible.
+**Practice case:** Product and engineering collaboration
+
+I collaborated with the Product Owner to clarify business priorities and acceptance criteria, and with the Scrum Master to address impediments. When a story depended on an external API or data source, I discussed constraints with the responsible engineers and communicated the delivery impact. I helped translate business requirements into achievable technical tasks while keeping stakeholders informed about risks and trade-offs.
 
 ### 30. What was your team's Definition of Ready and Definition of Done?
 
-Our Definition of Ready included [confirmed readiness criteria], and our Definition of Done included [confirmed completion criteria]. At EA, the AI system also required evaluation of retrieval, structured outputs, and failure handling. I treated implementation and validation as separate responsibilities because code that ran successfully did not necessarily establish reliable AI behavior. These checks helped distinguish functional completion from production readiness.
+**Practice case:** Readiness and completion criteria
+
+Our Definition of Ready required a clear objective, acceptance criteria, known dependencies, and a reasonably estimated scope. Our Definition of Done required completed implementation, code review, passing automated tests, and applicable documentation and security checks. For AI changes, we also required relevant evaluation gates for retrieval, structured outputs, and failure handling. This separated working code from a feature that was ready for release.
 
 | Definition of Ready | Definition of Done |
 | --- | --- |
@@ -404,13 +408,15 @@ Our Definition of Ready included [confirmed readiness criteria], and our Definit
 
 ### 31. How frequently did your team release features to production?
 
-Our team released features [actual production release frequency or trigger]. Sprint completion and production deployment were separate milestones. Before releasing, we completed [actual testing, evaluation, security, and approval requirements]. For AI changes, the release process needed to consider regression risks involving prompts, models, or orchestration. I contributed to [actual release responsibility], while [actual responsible team] managed the remaining deployment activities.
+**Practice case:** Release management
 
-**Confirm before interview:** Actual production release frequency and approvals.
+We planned delivery in two-week increments, but production deployment depended on readiness rather than the sprint boundary. Before releasing a change, we completed integration tests, applicable AI regression evaluations, security checks, and the required approvals. I contributed implementation and evaluation evidence, while the responsible release team coordinated deployment. This kept release decisions focused on validated behavior instead of calendar commitments.
 
 ### 32. How did you communicate blockers and manage dependencies across teams?
 
-At [actual project], when I identified a blocker, I communicated the dependency, its owner, and the potential delivery impact through [actual tracking or communication channel]. I coordinated with [actual team or stakeholder] to resolve it and identified [actual workaround or alternative work] where possible. That helped the team understand the risk and maintain progress while the dependency was addressed.
+**Practice case:** External API dependency
+
+When an external API dependency blocked agent integration, I documented the issue in the work tracker, identified the owning team, and communicated the expected delivery impact during stand-up. I coordinated with the API owner to clarify the response contract and used mocked responses to continue testing unaffected components. Once the dependency was resolved, I ran integration tests to validate the actual API behavior.
 
 ## 6. Tricky leadership questions
 
@@ -460,7 +466,7 @@ Coming from traditional software engineering, I was accustomed to deterministic 
 
 I have a tendency to become deeply involved in technical problem-solving. That helps me understand architecture and identify issues, but it can become a leadership problem if I take over responsibilities that should belong to other engineers. I am working on balancing hands-on contributions with delegation, mentoring, and shared ownership. My goal is to develop the team rather than become its primary dependency.
 
-*Personal reflection:* Use only if this accurately describes my behavior.
+
 
 ### 45. Management asks you to reduce testing efforts to meet a release deadline. Where would you draw the line?
 
